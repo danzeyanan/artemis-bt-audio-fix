@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Headphone band -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M32,56 A22,22 0 0,1 76,56"
+        android:strokeWidth="5.5"
+        android:strokeColor="#F8FAFC"
+        android:strokeLineCap="round" />
+
+    <!-- Left earcup -->
+    <path
+        android:fillColor="#F8FAFC"
+        android:pathData="M31,54 L34,54 Q37,54 37,57 L37,69 Q37,72 34,72 L31,72 Q28,72 28,69 L28,57 Q28,54 31,54 Z" />
+
+    <!-- Right earcup -->
+    <path
+        android:fillColor="#F8FAFC"
+        android:pathData="M74,54 L77,54 Q80,54 80,57 L80,69 Q80,72 77,72 L74,72 Q71,72 71,69 L71,57 Q71,54 74,54 Z" />
+
+    <!-- Restored audio waves -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M46,60 L46,68 M54,54 L54,70 M62,58 L62,68"
+        android:strokeWidth="4"
+        android:strokeColor="#38BDF8"
+        android:strokeLineCap="round" />
+</vector>

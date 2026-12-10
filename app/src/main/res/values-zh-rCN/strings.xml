@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Artemis BT Audio Fix</string>
+    <string name="xposed_description">将作用域应用内的 AudioAttributes.USAGE_GAME 重映射为 USAGE_MEDIA，解决部分联发科设备蓝牙 A2DP 音频卡死无声问题</string>
+</resources>

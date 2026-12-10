@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Artemis BT Audio Fix</string>
+    <string name="xposed_description">Remap AudioAttributes.USAGE_GAME to USAGE_MEDIA in scoped apps to prevent MediaTek Bluetooth A2DP HAL DISABLED silence</string>
+</resources>
